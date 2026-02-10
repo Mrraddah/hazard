@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="description" content="Electrohub contact page."/>
+  <title>Contact • Electrohub</title>
+  <link rel="stylesheet" href="assets/css/style.css"/>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="container">
+    <div class="nav">
+      <a class="brand" href="index.html">
+        <div class="logo"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+  <path d="M7 2h10a2 2 0 0 1 2 2v4H5V4a2 2 0 0 1 2-2Z" stroke="white" stroke-width="2" stroke-linecap="round"/>
+  <path d="M5 8h14v12a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V8Z" stroke="white" stroke-width="2" stroke-linecap="round"/>
+  <path d="M8 12h8M8 16h6" stroke="white" stroke-width="2" stroke-linecap="round"/>
+</svg></div>
+        <div>
+          <h1>Electrohub</h1>
+          <p>Quality electronics • Accra, Ghana</p>
+        </div>
+      </a>
+
+      <div class="navlinks" aria-label="Primary">
+        <a data-nav href="index.html">Home</a>
+        <a data-nav href="products.html">Products</a>
+        <a data-nav href="about.html">About</a>
+        <a data-nav href="faq.html">FAQ</a>
+        <a data-nav href="contact.html">Contact</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<div class="section">
+  <div class="container">
+    <div class="grid grid-2">
+      <div class="card p-24">
+        <h2 style="margin:0 0 8px">Contact Electrohub</h2>
+        <p style="margin:0;color:var(--muted)">
+          Have a question about a product, warranty, delivery, or pricing? Send us a message.
+          This form includes basic validation using JavaScript.
+        </p>
+
+        <div class="hr"></div>
+
+        <form class="form" id="contactForm" novalidate>
+          <div>
+            <label for="fullName">Full name</label>
+            <input id="fullName" type="text" placeholder="e.g., Emmanuel Addah"/>
+          </div>
+          <div>
+            <label for="email">Email address</label>
+            <input id="email" type="email" placeholder="e.g., emmanuel@example.com"/>
+          </div>
+          <div>
+            <label for="phone">Phone number (optional)</label>
+            <input id="phone" type="tel" placeholder="e.g., +233 55 123 4567"/>
+          </div>
+          <div>
+            <label for="subject">Subject</label>
+            <select id="subject">
+              <option value="">Select one</option>
+              <option>Product enquiry</option>
+              <option>Warranty support</option>
+              <option>Delivery information</option>
+              <option>Return request</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div>
+            <label for="message">Message</label>
+            <textarea id="message" placeholder="Type your message here..."></textarea>
+          </div>
+          <button class="btn" type="submit">Submit message</button>
+          <div id="formStatus" class="notice" style="display:block">Your message status will appear here.</div>
+        </form>
+      </div>
+
+      <div class="card p-24">
+        <h3 style="margin:0 0 8px">Store details</h3>
+        <p style="margin:0;color:var(--muted)">
+          Electrohub (Demo) <br/>
+          Tesano, Accra, Ghana
+        </p>
+
+        <div class="hr"></div>
+
+        <p style="margin:0"><strong>Phone:</strong> <span style="color:var(--muted)">+233 50 000 0000</span></p>
+        <p style="margin:0"><strong>Email:</strong> <span style="color:var(--muted)">support@electrohub.example</span></p>
+        <p style="margin:0"><strong>Business hours:</strong> <span style="color:var(--muted)">Mon–Sat, 8:00am–6:00pm</span></p>
+
+        <div class="hr"></div>
+
+        <h3 style="margin:0 0 8px">Embedded map (demo)</h3>
+        <p class="small" style="margin:0;color:var(--muted)">
+          You may replace this with a real Google Map embed link if required.
+        </p>
+
+        <div class="hr"></div>
+
+        <div class="card p-14" style="border-radius:22px">
+          <iframe
+            title="Map"
+            style="width:100%;height:280px;border:0;border-radius:18px"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            src="https://www.openstreetmap.org/export/embed.html?bbox=-0.233%2C5.565%2C-0.197%2C5.595&amp;layer=mapnik">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<div class="footer">
+  <div class="container">
+    <div class="card p-24">
+      <div class="grid grid-3">
+        <div>
+          <h3 style="margin:0 0 8px">Electrohub</h3>
+          <p style="margin:0;color:var(--muted)">
+            A simple electronics store website project built with HTML, CSS and JavaScript.
+            Designed for IT245 Foundations of Multimedia and Web Design.
+          </p>
+          <div class="hr"></div>
+          <p class="small" style="margin:0">
+            © <span id="year"></span> Electrohub. All rights reserved.
+          </p>
+        </div>
+        <div>
+          <h3 style="margin:0 0 8px">Quick Links</h3>
+          <p style="margin:0"><a href="products.html">Browse products</a></p>
+          <p style="margin:0"><a href="contact.html">Contact support</a></p>
+          <p style="margin:0"><a href="faq.html">FAQs</a></p>
+          <p style="margin:0"><a href="about.html">About Electrohub</a></p>
+        </div>
+        <div>
+          <h3 style="margin:0 0 8px">Store Info</h3>
+          <p style="margin:0;color:var(--muted)">Location: Tesano, Accra</p>
+          <p style="margin:0;color:var(--muted)">Phone: +233 50 000 0000</p>
+          <p style="margin:0;color:var(--muted)">Email: support@electrohub.example</p>
+          <div class="hr"></div>
+          <p class="small" style="margin:0;color:var(--muted)">
+            <span class="tag">Demo site</span>
+            <span class="tag">Blue/White theme</span>
+            <span class="tag">GitHub-ready</span>
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+<script src="assets/js/main.js"></script>
+
+</body>
+</html>

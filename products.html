@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="description" content="Electrohub product catalog page."/>
+  <title>Products • Electrohub</title>
+  <link rel="stylesheet" href="assets/css/style.css"/>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="container">
+    <div class="nav">
+      <a class="brand" href="index.html">
+        <div class="logo"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+  <path d="M7 2h10a2 2 0 0 1 2 2v4H5V4a2 2 0 0 1 2-2Z" stroke="white" stroke-width="2" stroke-linecap="round"/>
+  <path d="M5 8h14v12a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V8Z" stroke="white" stroke-width="2" stroke-linecap="round"/>
+  <path d="M8 12h8M8 16h6" stroke="white" stroke-width="2" stroke-linecap="round"/>
+</svg></div>
+        <div>
+          <h1>Electrohub</h1>
+          <p>Quality electronics • Accra, Ghana</p>
+        </div>
+      </a>
+
+      <div class="navlinks" aria-label="Primary">
+        <a data-nav href="index.html">Home</a>
+        <a data-nav href="products.html">Products</a>
+        <a data-nav href="about.html">About</a>
+        <a data-nav href="faq.html">FAQ</a>
+        <a data-nav href="contact.html">Contact</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<div class="section">
+  <div class="container">
+    <div class="card p-24">
+      <h2 style="margin:0 0 8px">Products</h2>
+      <p style="margin:0;color:var(--muted)">
+        Browse our product categories. Use the search and category filter to quickly find items.
+      </p>
+
+      <div class="hr"></div>
+
+      <div class="grid grid-2" style="align-items:end">
+        <div>
+          <label for="search">Search products</label>
+          <input id="search" type="text" placeholder="e.g., iPhone, Dell, earbuds, charger"/>
+        </div>
+        <div>
+          <label for="category">Filter by category</label>
+          <select id="category">
+            <option value="all">All categories</option>
+            <option value="phones">Phones</option>
+            <option value="computing">Computing</option>
+            <option value="audio">Audio</option>
+            <option value="accessories">Accessories</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="hr"></div>
+
+      <div class="grid grid-4" id="phones">
+        <!-- Phones -->
+        <div class="card p-18 product" data-product data-cat="phones" data-name="Samsung Galaxy A54">
+          <div class="thumb"><strong>Phone</strong></div>
+          <h3>Samsung Galaxy A54</h3>
+          <p>128GB • 8GB RAM • 5G</p>
+          <div class="price"><strong>GHS 4,900</strong><span class="pill">In stock</span></div>
+        </div>
+        <div class="card p-18 product" data-product data-cat="phones" data-name="iPhone 13">
+          <div class="thumb"><strong>Phone</strong></div>
+          <h3>iPhone 13</h3>
+          <p>128GB • A15 Bionic</p>
+          <div class="price"><strong>GHS 7,600</strong><span class="pill">In stock</span></div>
+        </div>
+        <div class="card p-18 product" data-product data-cat="phones" data-name="Tecno Camon 20">
+          <div class="thumb"><strong>Phone</strong></div>
+          <h3>Tecno Camon 20</h3>
+          <p>256GB • 8GB RAM</p>
+          <div class="price"><strong>GHS 3,150</strong><span class="pill">Hot</span></div>
+        </div>
+        <div class="card p-18 product" data-product data-cat="phones" data-name="Infinix Note 30">
+          <div class="thumb"><strong>Phone</strong></div>
+          <h3>Infinix Note 30</h3>
+          <p>128GB • 8GB RAM</p>
+          <div class="price"><strong>GHS 2,650</strong><span class="pill">In stock</span></div>
+        </div>
+
+        <!-- Computing -->
+        <div class="card p-18 product" id="computing" data-product data-cat="computing" data-name="Dell Inspiron 15">
+          <div class="thumb"><strong>Laptop</strong></div>
+          <h3>Dell Inspiron 15</h3>
+          <p>Core i5 • 8GB • 512GB SSD</p>
+          <div class="price"><strong>GHS 9,900</strong><span class="pill">In stock</span></div>
+        </div>
+        <div class="card p-18 product" data-product data-cat="computing" data-name="HP Pavilion 14">
+          <div class="thumb"><strong>Laptop</strong></div>
+          <h3>HP Pavilion 14</h3>
+          <p>Core i5 • 16GB • 512GB SSD</p>
+          <div class="price"><strong>GHS 11,500</strong><span class="pill">New</span></div>
+        </div>
+        <div class="card p-18 product" data-product data-cat="computing" data-name="Lenovo ThinkPad X1">
+          <div class="thumb"><strong>Laptop</strong></div>
+          <h3>Lenovo ThinkPad X1</h3>
+          <p>Core i7 • 16GB • 1TB SSD</p>
+          <div class="price"><strong>GHS 16,800</strong><span class="pill">Limited</span></div>
+        </div>
+        <div class="card p-18 product" data-product data-cat="computing" data-name="Samsung Galaxy Tab A8">
+          <div class="thumb"><strong>Tablet</strong></div>
+          <h3>Samsung Galaxy Tab A8</h3>
+          <p>64GB • 4GB RAM</p>
+          <div class="price"><strong>GHS 2,250</strong><span class="pill">In stock</span></div>
+        </div>
+
+        <!-- Audio -->
+        <div class="card p-18 product" id="audio" data-product data-cat="audio" data-name="JBL Tune 510BT">
+          <div class="thumb"><strong>Audio</strong></div>
+          <h3>JBL Tune 510BT</h3>
+          <p>Wireless headphones • Bass</p>
+          <div class="price"><strong>GHS 520</strong><span class="pill">In stock</span></div>
+        </div>
+        <div class="card p-18 product" data-product data-cat="audio" data-name="AirPods 2nd Gen">
+          <div class="thumb"><strong>Audio</strong></div>
+          <h3>AirPods (2nd Gen)</h3>
+          <p>Apple earbuds • Bluetooth</p>
+          <div class="price"><strong>GHS 1,150</strong><span class="pill">In stock</span></div>
+        </div>
+        <div class="card p-18 product" data-product data-cat="audio" data-name="Oraimo FreePods 3">
+          <div class="thumb"><strong>Audio</strong></div>
+          <h3>Oraimo FreePods 3</h3>
+          <p>True wireless earbuds</p>
+          <div class="price"><strong>GHS 420</strong><span class="pill">Hot</span></div>
+        </div>
+        <div class="card p-18 product" data-product data-cat="audio" data-name="Sony WH-CH520">
+          <div class="thumb"><strong>Audio</strong></div>
+          <h3>Sony WH‑CH520</h3>
+          <p>Bluetooth headphones</p>
+          <div class="price"><strong>GHS 680</strong><span class="pill">New</span></div>
+        </div>
+
+        <!-- Accessories -->
+        <div class="card p-18 product" data-product data-cat="accessories" data-name="USB-C Fast Charger 25W">
+          <div class="thumb"><strong>Accessory</strong></div>
+          <h3>USB‑C Fast Charger (25W)</h3>
+          <p>Fast charging • Type‑C</p>
+          <div class="price"><strong>GHS 140</strong><span class="pill">In stock</span></div>
+        </div>
+        <div class="card p-18 product" data-product data-cat="accessories" data-name="Power Bank 20000mAh">
+          <div class="thumb"><strong>Accessory</strong></div>
+          <h3>Power Bank (20,000mAh)</h3>
+          <p>Dual USB • LED display</p>
+          <div class="price"><strong>GHS 260</strong><span class="pill">In stock</span></div>
+        </div>
+        <div class="card p-18 product" data-product data-cat="accessories" data-name="Laptop Backpack">
+          <div class="thumb"><strong>Accessory</strong></div>
+          <h3>Laptop Backpack</h3>
+          <p>Water resistant • 15.6"</p>
+          <div class="price"><strong>GHS 230</strong><span class="pill">New</span></div>
+        </div>
+        <div class="card p-18 product" data-product data-cat="accessories" data-name="Bluetooth Mouse">
+          <div class="thumb"><strong>Accessory</strong></div>
+          <h3>Bluetooth Mouse</h3>
+          <p>Rechargeable • Silent click</p>
+          <div class="price"><strong>GHS 120</strong><span class="pill">In stock</span></div>
+        </div>
+
+      </div>
+
+      <div class="hr"></div>
+      <p class="small" style="margin:0;color:var(--muted)">
+        Note: Prices are for project demonstration only.
+      </p>
+    </div>
+  </div>
+</div>
+
+
+<div class="footer">
+  <div class="container">
+    <div class="card p-24">
+      <div class="grid grid-3">
+        <div>
+          <h3 style="margin:0 0 8px">Electrohub</h3>
+          <p style="margin:0;color:var(--muted)">
+            A simple electronics store website project built with HTML, CSS and JavaScript.
+            Designed for IT245 Foundations of Multimedia and Web Design.
+          </p>
+          <div class="hr"></div>
+          <p class="small" style="margin:0">
+            © <span id="year"></span> Electrohub. All rights reserved.
+          </p>
+        </div>
+        <div>
+          <h3 style="margin:0 0 8px">Quick Links</h3>
+          <p style="margin:0"><a href="products.html">Browse products</a></p>
+          <p style="margin:0"><a href="contact.html">Contact support</a></p>
+          <p style="margin:0"><a href="faq.html">FAQs</a></p>
+          <p style="margin:0"><a href="about.html">About Electrohub</a></p>
+        </div>
+        <div>
+          <h3 style="margin:0 0 8px">Store Info</h3>
+          <p style="margin:0;color:var(--muted)">Location: Tesano, Accra</p>
+          <p style="margin:0;color:var(--muted)">Phone: +233 50 000 0000</p>
+          <p style="margin:0;color:var(--muted)">Email: support@electrohub.example</p>
+          <div class="hr"></div>
+          <p class="small" style="margin:0;color:var(--muted)">
+            <span class="tag">Demo site</span>
+            <span class="tag">Blue/White theme</span>
+            <span class="tag">GitHub-ready</span>
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+<script src="assets/js/main.js"></script>
+
+</body>
+</html>
